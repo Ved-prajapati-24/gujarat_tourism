@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gujarat Tourism Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="top-header">
+        <div class="container">
+            <div class="24x7">
+                <img src="24x7.png" alt="24x7">
+            </div>
+        </div>
+    </header>
+    <section>
+        <div class="top-header-main">
+    <div class="header-container">
+
+        <div class="logo-box">
+            <img src="logo.png" alt="Gujarat Tourism Logo">
+        </div>
+
+        <div class="banner-box">
+            <img src="rann-utsav-booking.jpg" alt="Booking Now Open">
+        </div>
+
+    </div>
+</div>
+    </section>
+
+    <nav class="navbar">
+    <ul class="menu">
+
+        <li class="active"><a href="#">HOME</a></li>
+        <li><a href="#">WHY US</a></li>
+        <li><a href="#">TOUR PACKAGES</a></li>
+        <li><a href="#">HOTEL BOOKING</a></li>
+
+        <!-- RANN UTSAV -->
+        <li class="dropdown">
+            <a href="#">RANN UTSAV</a>
+            <ul class="dropdown-menu">
+                <li><a href="#">Rann Utsav Tent City</a></li>
+                <li><a href="#">White Rann Resort</a></li>
+            </ul>
+        </li>
+
+        <!-- STATUE OF UNITY -->
+        <li class="dropdown">
+            <a href="#">STATUE OF UNITY</a>
+            <ul class="dropdown-menu">
+                <li><a href="#">Accommodation in Tent</a></li>
+                <li><a href="#">Accommodation Hotel</a></li>
+            </ul>
+        </li>
+
+        <li><a href="#">CAR RENTAL</a></li>
+        <li><a href="#">CONTACT US</a></li>
+
+    </ul>
+</nav>
+
+
+
+
+    <section class="hero">
+
+    <div class="slider">
+    <img id="heroImage" class="hero-img" src="images/hero1.jpg">
+
+    <!-- HERO TEXT -->
+    <div class="hero-text">
+        <h1 id="heroTitle">Sasan Gir</h1>
+        <p id="heroSubtitle">National Park</p>
+    </div>
+
+    <button class="prev" onclick="prevSlide()">❮</button>
+    <button class="next" onclick="nextSlide()">❯</button>
+    </div>
+
+
+    <!-- SOCIAL ICONS -->
+    <div class="social-bar">
+
+    <a href="#" class="social facebook">
+        <i class="fab fa-facebook-f"></i>
+        <span>Facebook</span>
+    </a>
+
+    <a href="#" class="social twitter">
+        <i class="fab fa-twitter"></i>
+        <span>Twitter</span>
+    </a>
+
+    <a href="#" class="social google">
+        <i class="fab fa-google-plus-g"></i>
+        <span>Google+</span>
+    </a>
+
+    <a href="#" class="social youtube">
+        <i class="fab fa-youtube"></i>
+        <span>YouTube</span>
+    </a>
+
+    <a href="#" class="social instagram">
+        <i class="fab fa-instagram"></i>
+        <span>Instagram</span>
+    </a>
+
+</div>
+
+
+
+    <!-- QUICK INQUIRY BUTTON -->
+    <div class="quick-btn" onclick="toggleInquiry()">Quick Inquiry</div>
+
+    <!-- QUICK INQUIRY FORM -->
+    <div class="quick-form" id="quickForm">
+        <h3>Quick Inquiry</h3>
+        <input placeholder="Name">
+        <input placeholder="Your City">
+        <input placeholder="Phone">
+        <input placeholder="Email">
+        <input type="date">
+        <textarea placeholder="Describe your tour"></textarea>
+        <button>SUBMIT</button>
+    </div>
+
+</section>
+
+<section class="about-gujarat">
+
+    <h2>Gujarat Tourism - Explore Culture, Heritage and Spirituality in Gujarat</h2>
+
+    <p>
+        Gujarat is a state in the western part of India famous for its diverse culture, heritage and authentic cuisine.
+        It’s one of the unique and marvelous sights of India. Situated on the banks of Sabarmati River,
+        Gujarat houses some of the best artifacts from the medieval period. History of this place speaks for itself.
+        It stretches from the age old Harappan Civilization to the Mughal period. Gujarat’s endless stories
+        from ground to the sky are timeless with historical and cultural traditions embellishing this State.
+    </p>
+
+    <p>
+        Gujarat is also the land of Lord Krishna. It’s the hometown to India famous freedom fighter Mahatma Gandhi.
+        Hospitality, compassion, endurance is the edifice upon which <strong>Gujarat Tourism</strong> is built.
+        Gujarat offers its tourists scenic beauty from
+        <span class="highlight">Great Rann of Kutch</span> to the hills of Satpura.
+        Gujarat is the only place in the entire world to view pure Asiatic lions.
+    </p>
+
+</section>
+
+
+<section class="icon-section">
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="rann-utsav-tent-city.png" alt="">
+        </div>
+        <p>Rann Utsav Tent City</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="resort.png" alt="">
+        </div>
+        <p>White Rann Resort</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="statue-of-unity.png" alt="">
+        </div>
+        <p>Statue of Unity Tent City</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="narmada-tent-city.png" alt="">
+        </div>
+        <p>Narmada Tent City</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="white-sands.png" alt="">
+        </div>
+        <p>white sand bay mandavi</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="fair-festival.png" alt="">
+        </div>
+        <p>Fair and Festival</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="Luxurious.png" alt="">
+        </div>
+        <p>luxurious tour</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="Weekend.png" alt="">
+        </div>
+        <p>Weekend Gateways</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="Heritage.png" alt="">
+        </div>
+        <p>Heritage Hotels</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="Eco-camp.png" alt="">
+        </div>
+        <p>diwali deals</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="map.png" alt="">
+        </div>
+        <p>Maps</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="Kutch.png" alt="">
+        </div>
+        <p>Kutch Tourism</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="Safari.png" alt="">
+        </div>
+        <p>Gir Safari Permit</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="blog.png" alt="">
+        </div>
+        <p>Our Blog</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="Gallery.png" alt="">
+        </div>
+        <p>Video Gallery</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon-circle">
+            <img src="Guest.png" alt="">
+        </div>
+        <p>Guest Feedback</p>
+    </div>
+
+</section>
+
+<section class="tourist-places">
+
+    <h2>Tourist Places in Gujarat</h2>
+
+    <h3>Ahmedabad Tourism</h3>
+    <p>
+        Ahmedabad is one of the Ideal and unique places to cover all the destinations of Gujarat.
+        There are some interesting places to see in and around this city. Some of the features that
+        perfectly describe this city of Gujarat are magnificent monuments, wonderful and delightful
+        museums and gorgeous, peaceful lakes. An abundance of sightseeing places can be found here
+        which are worth a visit.
+    </p>
+
+    <p>
+        <strong>Adalaj</strong> is marked as one of the most excellent step wells also known as Baolis of Gujarat.
+        It serves as a fabulous treat during the months of scorching heat.
+    </p>
+
+    <p>
+        <strong>Lothal</strong> city is one of the interesting places of Ahmedabad, especially according to
+        archaeological view. This town was established about 4500 years ago and is well connected with
+        the Indus Valley cities of Mohenjodaro and Harappa.
+    </p>
+
+    <p>
+        For bird lovers, <strong>Nalsarovar</strong> is a delightful paradise. The best time to visit this place
+        is from November to February. Nalsarovar captures large varieties of indigenous and migratory birds.
+    </p>
+
+    <p>
+        <strong>Patan</strong> is a must to visit because it is the leading manufacturer of the intricately
+        designed Patola silk saris. It has also been the ancient capital city of Ahmedabad.
+        Hence, this place is usually liked by the historians, who are always in the quest to explore
+        more and more facts about the past.
+    </p>
+
+    <h3>Somnath & Dwarka Tourism</h3>
+
+    <p>
+        The Somnath temple located in Prabhas Patan near Veraval in Saurashtra on the western coast of Gujarat,
+        India, is the first among the twelve Jyotirlinga shrines of Shiva. It is an important pilgrimage
+        and tourist spot.
+    </p>
+
+    <p>
+        Dwarka is one of the seven ancient towns (sapta puris) to visit. It is believed that immediately
+        after the death of Lord Krishna and the consequent demise of the Yadav Dynasty a massive flood
+        gulped Dwarka and submerged the city of gold beneath the ocean.
+    </p>
+
+    <h3>Some of the unique facts about Gujarat that make it sure to visit state:</h3>
+
+    <ul>
+        <li>Only lion sanctuary of Asia.</li>
+        <li>Only site for the Indus valley civilization.</li>
+        <li>An elaborate network of hotels, restaurants.</li>
+        <li>Unique and diverse culture.</li>
+        <li>Lengthiest coastline.</li>
+        <li>State with 14 Airports.</li>
+    </ul>
+
+    <p class="closing-text">
+        Let’s explore the beauty of Gujarat and its well known Culture with the leading tourism group in Gujarat.
+        So you can visit Gujarat tourism website
+        <a href="#">www.gujarattourismonline.com</a>
+        for information or <span>Contact Us</span> for best deals.
+    </p>
+
+</section>
+
+<!-- FOOTER TOGGLE BAR -->
+<div class="footer-toggle" onclick="toggleFooter()">
+    <span id="toggleText">Open</span>
+    <span id="toggleIcon">▲</span>
+</div>
+
+<!-- FOOTER MENU -->
+<div class="footer-menu" id="footerMenu">
+
+    <div class="footer-columns">
+
+        <!-- COLUMN 1 -->
+        <div class="footer-col">
+            <h4>NAVIGATION</h4>
+            <a href="#">Home</a>
+            <a href="#">Why Us</a>
+            <a href="#">Tour Packages</a>
+            <a href="#">Hotel Booking</a>
+            <a href="#">Car Rental</a>
+            <a href="#">Rann Utsav</a>
+            <a href="#">Travel Guide</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <!-- COLUMN 2 -->
+        <div class="footer-col">
+            <h4>GUJARAT PACKAGES</h4>
+            <a href="#">Dwarka Somnath Tour</a>
+            <a href="#">Khusboo Gujarat ki</a>
+            <a href="#">Saurashtra Darshan</a>
+            <a href="#">Best of Gujarat Tour</a>
+            <a href="#">Sizzling Kutch</a>
+            <a href="#">Panch Dwarka Tour</a>
+            <a href="#">Gujarat Tourism Packages</a>
+            <a href="#">Gujarat Group Tour</a>
+        </div>
+
+        <!-- COLUMN 3 -->
+        <div class="footer-col">
+            <h4>HOTELS IN GUJARAT</h4>
+            <a href="#">Hotels in Ahmedabad</a>
+            <a href="#">Hotels in Dwarka</a>
+            <a href="#">Hotels in Somnath</a>
+            <a href="#">Hotels in Diu</a>
+            <a href="#">Hotels in Sasangir</a>
+            <a href="#">Hotels in Saputara</a>
+            <a href="#">Hotels in Kutch</a>
+            <a href="#">Hotels in Junagadh</a>
+        </div>
+
+        <!-- COLUMN 4 -->
+        <div class="footer-col">
+            <h4>GUJARAT TOURISM</h4>
+            <a href="#">About Gujarat</a>
+            <a href="#">Weekend Getaways</a>
+            <a href="#">Sightseeing places in Gujarat</a>
+            <a href="#">Tourist attraction in Gujarat</a>
+            <a href="#">Maps of Gujarat</a>
+            <a href="#">Gir Safari permit</a>
+            <a href="#">Kutch Tourism</a>
+            <a href="#">Fairs & Festival</a>
+        </div>
+
+    </div>
+</div>
+
+<section class="associate-wrapper">
+
+    <!-- CENTER WHITE BOX -->
+    <div class="associate-center-box">
+
+        <!-- SINGLE IMAGE -->
+        <img src="footer1.png" class="associate-img" alt="Associate Logos">
+    </div>
+
+    <!-- RIGHT PROMO BOX -->
+    <div class="promo-box">
+        <div class="promo-top">GET PROMOTIONAL</div>
+        <div class="promo-bottom">
+            OFFERS Register
+            <span class="arrow">›</span>
+        </div>
+    </div>
+
+</section>
+
+<footer class="bottom-footer">
+    <div class="footer-inner">
+
+        <div class="footer-center">
+            GUJARAT TOURISM ONLINE © 2015-18 | All rights reserved
+        </div>
+
+        <div class="footer-right">
+            DESIGN BY <span>WEBPLUS</span>
+        </div>
+
+    </div>
+</footer>
+
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
